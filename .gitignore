@@ -1,0 +1,43 @@
+# ============================
+# Jigyasa AI — .gitignore
+# ============================
+
+# CRITICAL — Never commit these
+.env
+*.db
+
+# ChromaDB local data
+vector_store/chroma_db/
+
+# Uploaded files
+uploads/
+
+# NCERT data (too large for git)
+ncert_data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Node / React
+frontend/node_modules/
+frontend/.env
+frontend/build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
